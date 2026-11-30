@@ -5,7 +5,7 @@
 One loader for Legend of Heroes: Three Kingdoms — **spoofer, aimbot, skins and ESP**. Built for the current None (single-player) patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/hDU7zmI2l6nNkPkm5"><img src="button.svg" alt="Get started Pro" height="46"></a>
+  <a href="https://share.google/BAEwwWculZdHzNogL"><img src="button.svg" alt="Get started Pro" height="46"></a>
 </p>
 
 ## 🔐 Keybinds That Do Not Conflict
