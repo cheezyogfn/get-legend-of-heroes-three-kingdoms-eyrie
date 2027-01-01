@@ -186,7 +186,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Legend of Heroes: Three Kingdoms · Updated 2026-12-31 · Shared under the MIT License*
+*Legend of Heroes: Three Kingdoms · Updated 2027-01-01 · Shared under the MIT License*
 
 
-Updated 2026-12-31.
+Updated 2027-01-01.
